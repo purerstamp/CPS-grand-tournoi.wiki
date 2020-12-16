@@ -24,6 +24,12 @@ Vérifiez la sortie. Il est normalement indiqué que le serveur est accessible e
 
 NB: Le serveur redémarre automatiquement lorsque des modifications sont apportées dans le code des différentes applications.
 
+### Administration
+
+Un panneau d'administration est disponible à l'adresse http://localhost:8000/admin. Les identifiants de l'admin sont *sigle de trois lettres bien connu* / *nom de code interne du projet*.
+
+Sont visuables ici les modèles déployés soit l'équivalence des tables en base de données. Par exemple, le modèle Episode correspondant à la table de même nom, qui stocke en base de données la liste des épisodes.
+
 ## Une brève introduction à Django
 
 ### Qu'est-ce que Django ?
